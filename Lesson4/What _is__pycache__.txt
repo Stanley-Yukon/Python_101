@@ -1,0 +1,19 @@
+What __pycache__ is ???
+
+It’s an automatic cache directory created by Python.
+When you import a module (like your mod1.py), Python compiles it into bytecode for faster execution next time.
+These compiled files are stored in __pycache__.
+Inside you’ll see files like:
+
+'''
+mod1.cpython-311.pyc ???
+
+mod1 → your module name.
+cpython-311 → means compiled for CPython version 3.11.
+.pyc → “Python compiled” file.
+'''
+
+Why it suddenly appeared ???
+
+The moment you imported mod1 in another script (or ran Python in a way that loads it as a module), Python cached it.
+That’s why before importing, the folder wasn’t there — and now it is.

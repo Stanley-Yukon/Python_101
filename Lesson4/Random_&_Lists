@@ -1,0 +1,22 @@
+import random
+
+#random.randrange(stop)...lots more
+#random.randrange(start, stop[, step])
+
+#*random.randint(a,b)
+#Returns integer N, a<=N<=b, rand_range(a,b+1)
+randomChoice = random.randint(1,10)
+HeadsOrTails = random.randint(0,1)
+
+#!MODULARITY Example-> Refer to mod1.py
+import mod1
+#(Contains bigRand) #*(no need for .py)
+
+new = mod1.bigRand + randomChoice
+print(new)
+
+print(mod1.trueRand)
+print(mod1.uniformRand)
+
+ 
+
