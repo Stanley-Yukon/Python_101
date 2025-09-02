@@ -1,0 +1,94 @@
+import random
+
+choices = [1,2,3]
+COMChoice = random.choice(choices)
+
+Player = " Player Wins "
+Comp = " Computer Wins "
+user = "n"
+
+'''
+    _______               ________                  _______
+---'   ____)          ---'    ____)____         ---'   ____)____
+      (_____)                   _______)_                   ____)
+      (_____)                   _________)               ________)
+      (____)                   _______)               (____)
+---.__(___)           ---.__________)          ---.__(___)
+
+   Rock                  Paper                      Scissors
+'''
+ascii_art = {
+    1: [
+        "    ________",
+        "---'    ____)",
+        "       (_____)",
+        "{user} (_____)",
+        "       (____)",
+        "---.___(___)"
+    ],
+    2: [
+        "    ________",
+        "---'    ____)____",
+        "           ______)",
+        "{user}    ________)",
+        "         _______)",
+        "---.__________)"
+    ],
+    3: [
+        "    _______",
+        "---'   ____)____",
+        "        ________)",
+        "{user}  _________)",
+        "       (____)",
+        "---.___(___)"
+    ]
+}
+'''
+This is a dictionary where the keys are integers (1, 2, 3) representing Rock, Paper, and Scissors.
+
+Each key maps to a list of strings — each string is one line of ASCII art.
+For example:
+
+ascii_art[1] is the whole Rock ✊ drawing as a list of lines.
+'''
+
+while(1):
+    user = " YOU"
+    playerChoice = int(input("    WELCOME TO ROCK, SCISSORS, PAPER !!!\n    1.Rock\n    2.Paper\n    3.Scissors\n    4.End Game\n    Your Choice : "))
+    print()
+    if playerChoice in ascii_art:
+        for line in ascii_art[playerChoice]:
+            print(line.format(user="  YOU "))
+        print()
+
+    elif playerChoice==4:
+        print("Game Ended")
+        break
+
+    else:
+        print("Try again")
+        continue
+#------------------------------------------------------------------------
+    user = " COM "
+    for line in ascii_art[COMChoice]:
+        print(line.format(user="  COM "))
+
+    if playerChoice == COMChoice:
+        print("    DRAW\n\n")
+    elif (playerChoice == 1 and COMChoice == 3) or \
+        (playerChoice == 2 and COMChoice == 1) or \
+        (playerChoice == 3 and COMChoice == 2):
+        print(f"    "+Player+" !!! \n\n")
+    else:
+        print("    "+Comp+" !!! \n\n")
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,28 @@
+import random
+
+friends = ["Adam", "Boris", "Charles", "Dick", "Ethan"]
+
+#1
+print(random.choice(friends))
+print(len(friends))
+
+#2
+RandomIndex = int(random.random()*len(friends))
+print(friends[RandomIndex])
+
+#Split into Fruits and Veggies - NESTED LISTS
+mixedBag = ["Strawberries","Spinach","Cabbage","Blueberries"]
+print(mixedBag)
+
+mixedLists = [["Strawberries","Blueberries"],["Spinach", "Cabbage"]]
+print(mixedLists)
+
+
+
+
+
+
+
+
+
+
